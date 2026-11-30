@@ -1,0 +1,1621 @@
+[
+ {
+  "form": 1,
+  "pages": [
+   2,
+   2
+  ],
+  "title": "ЗАКЛУЧОК за одбивање на барањето за спроведување на извршување",
+  "legal_basis_hint": "(врз основа на членовите 2 став (2), 3 став (2), 5 став (1), 9, 14, 15,16, 17,19, 32 став (2),",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1204
+ },
+ {
+  "form": 2,
+  "pages": [
+   3,
+   3
+  ],
+  "title": "ЗАКЛУЧОК за поправање на грешки во актите на извршителот",
+  "legal_basis_hint": "",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1478
+ },
+ {
+  "form": 3,
+  "pages": [
+   4,
+   5
+  ],
+  "title": "БАРАЊЕ за податоци од должник",
+  "legal_basis_hint": "(врз основа на член 26 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "employer",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 1826
+ },
+ {
+  "form": 4,
+  "pages": [
+   6,
+   6
+  ],
+  "title": "ЗАКЛУЧОК за запирање на извригување",
+  "legal_basis_hint": "(врз основа на членовите 29 став (1) и 93 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1205
+ },
+ {
+  "form": 5,
+  "pages": [
+   7,
+   7
+  ],
+  "title": "ЗАКЛУЧОК за прекинување на извршување",
+  "legal_basis_hint": "(врз основа на член 30 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1163
+ },
+ {
+  "form": 6,
+  "pages": [
+   8,
+   8
+  ],
+  "title": "",
+  "legal_basis_hint": "(врз основа на член 30 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1180
+ },
+ {
+  "form": 7,
+  "pages": [
+   9,
+   9
+  ],
+  "title": "ЗАКЛУЧОК за прекинување на извршување кога странката е правно лице",
+  "legal_basis_hint": "(врз основа на член 30 став (4) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1172
+ },
+ {
+  "form": 8,
+  "pages": [
+   10,
+   10
+  ],
+  "title": "ДОСТАВНИЦА",
+  "legal_basis_hint": "(врз основа на член 40 од Законот за извршување)",
+  "roles": [],
+  "has_table": false,
+  "ocr_chars": 793
+ },
+ {
+  "form": 9,
+  "pages": [
+   11,
+   11
+  ],
+  "title": "СЛУЖБЕНА БЕЛЕШКА",
+  "legal_basis_hint": "(врз основа на членовите 40 став (1) алинеја 6 и член 6 став (1) од Законот за",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1221
+ },
+ {
+  "form": 10,
+  "pages": [
+   12,
+   12
+  ],
+  "title": "",
+  "legal_basis_hint": "(врз основа на член 40 став (1) алинеја 13 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1121
+ },
+ {
+  "form": 11,
+  "pages": [
+   13,
+   13
+  ],
+  "title": "ИЗВЕСТУВАЊЕ за состојба на предмет",
+  "legal_basis_hint": "(врз основа на 40 став (1) алинеја 15 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1358
+ },
+ {
+  "form": 12,
+  "pages": [
+   14,
+   14
+  ],
+  "title": "ЗАПИСНИК ЗА ОБЕЗБЕДУВАЊЕ НА МАТЕРИЈАЛНИ ДОКАЗИ",
+  "legal_basis_hint": "(врз основа на член 40 став (1) алинеја 17 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 962
+ },
+ {
+  "form": 13,
+  "pages": [
+   15,
+   15
+  ],
+  "title": "ПОТВРДА",
+  "legal_basis_hint": "(врз основа на 40 став (1) алинеја 18 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1173
+ },
+ {
+  "form": 14,
+  "pages": [
+   16,
+   16
+  ],
+  "title": "БАРАЊЕ за информации и податоци поради спроведување на извршување",
+  "legal_basis_hint": "(врз основа на член 41 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 716
+ },
+ {
+  "form": 15,
+  "pages": [
+   17,
+   17
+  ],
+  "title": "БАРАЊЕ за асистенција од полиција при спроведување на извригување",
+  "legal_basis_hint": "(врз основа на член 41 став (3) и член 85 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 901
+ },
+ {
+  "form": 16,
+  "pages": [
+   18,
+   18
+  ],
+  "title": "ИЗВЕСТУВАЊЕ",
+  "legal_basis_hint": "(врз основа на 47 став (2) од Законот за извригување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1163
+ },
+ {
+  "form": 17,
+  "pages": [
+   19,
+   19
+  ],
+  "title": "БАРАЊЕ за добивање дозвола за преземање на извршно дејствие во стан на должник",
+  "legal_basis_hint": "(врз основа на член ВА став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1262
+ },
+ {
+  "form": 18,
+  "pages": [
+   20,
+   21
+  ],
+  "title": "ЗАПИСНИК",
+  "legal_basis_hint": "(врз основа на член 84 став (8) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1246
+ },
+ {
+  "form": 19,
+  "pages": [
+   22,
+   22
+  ],
+  "title": "ЗАКЛУЧОК за одлагање на извршување",
+  "legal_basis_hint": "(врз основа на член 91 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1004
+ },
+ {
+  "form": 20,
+  "pages": [
+   23,
+   24
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 96 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 3218
+ },
+ {
+  "form": 21,
+  "pages": [
+   25,
+   26
+  ],
+  "title": "ЗАКЛУЧОК за утврдување на трошоци за извршување",
+  "legal_basis_hint": "(врз основа на членовите 96, 113 и 193 од Законот за извршување, според кои",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1709
+ },
+ {
+  "form": 22,
+  "pages": [
+   27,
+   27
+  ],
+  "title": "ПОП И Ш АН О СЕ ЗАБРАНУВА ОТУЃУВАЊЕ, ОПТОВАРУВАЊЕ ИЛИ БИЛО КАКВО РАСПОЛАГАЊЕ СО ОВОЈ ПРЕДМЕТ. ПРЕДУПРЕДУВАЊЕ!",
+  "legal_basis_hint": "(врз основа на член 96 од Законот за извршување)",
+  "roles": [
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 960
+ },
+ {
+  "form": 23,
+  "pages": [
+   28,
+   28
+  ],
+  "title": "ЗАКЛУЧОК за известување на странката за попис",
+  "legal_basis_hint": "(врз основа на член 96 ставови (4), (5) и (6) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1112
+ },
+ {
+  "form": 24,
+  "pages": [
+   29,
+   30
+  ],
+  "title": "ЗАПИСНИК ЗА БЕЗУСПЕШЕН ОБИД ЗА ПОПИС",
+  "legal_basis_hint": "(врз основа на член 102 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1566
+ },
+ {
+  "form": 25,
+  "pages": [
+   31,
+   33
+  ],
+  "title": "ЗАПИСНИК ЗА ПОПИС И ПРОЦЕНА НА ПОДВИЖНИ ПРЕДМЕТИ",
+  "legal_basis_hint": "(врз основа на членовите 103, 104 и 105 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 4075
+ },
+ {
+  "form": 26,
+  "pages": [
+   34,
+   35
+  ],
+  "title": "ЗАКЛУЧОК за пристапување кон извршен попис од друг извршител",
+  "legal_basis_hint": "(врз основа на член 106 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1912
+ },
+ {
+  "form": 27,
+  "pages": [
+   36,
+   36
+  ],
+  "title": "ЗАКЛУЧОК за бришење на права и товари во заложен регистар",
+  "legal_basis_hint": "(врз основа на член 107 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 968
+ },
+ {
+  "form": 28,
+  "pages": [
+   37,
+   37
+  ],
+  "title": "ЗАКЛУЧОК за начин на продажба на попишаните предмети",
+  "legal_basis_hint": "(врз основа на член 109 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer"
+  ],
+  "has_table": false,
+  "ocr_chars": 1597
+ },
+ {
+  "form": 29,
+  "pages": [
+   38,
+   39
+  ],
+  "title": "ЗАКЛУЧОК ЗА ПРОДАЖБА НА ПОДВИЖНИ ПРЕДМЕТИ СО УСНО ЈАВНО НАДДАВАЊЕ",
+  "legal_basis_hint": "(врз основа на членовите 108 и 109 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer"
+  ],
+  "has_table": false,
+  "ocr_chars": 1957
+ },
+ {
+  "form": 30,
+  "pages": [
+   40,
+   42
+  ],
+  "title": "ЗАПИСНИК ЗА ПРОДАЖБА НА ПРЕДМЕТИ СО УСНО ЈАВНО НАДДАВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 109 став (6) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 3183
+ },
+ {
+  "form": 31,
+  "pages": [
+   43,
+   44
+  ],
+  "title": "ЗАКЛУЧОК за продавање на подвижни предмети по цат на непосредна спогодба",
+  "legal_basis_hint": "(врз основа на член 110 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer"
+  ],
+  "has_table": false,
+  "ocr_chars": 1724
+ },
+ {
+  "form": 32,
+  "pages": [
+   45,
+   46
+  ],
+  "title": "ДОГОВОР ЗА ПРОДАЖБА НА ПОДВИЖНИ ПРЕДМЕТИ СО НЕПОСРЕДНА СПОГОДБА",
+  "legal_basis_hint": "(врз основа на член 110 став (4) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer"
+  ],
+  "has_table": false,
+  "ocr_chars": 2378
+ },
+ {
+  "form": 33,
+  "pages": [
+   47,
+   47
+  ],
+  "title": "ИЗВРШНГЕЛ",
+  "legal_basis_hint": "(врз основа на член ПО став (5јод Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 945
+ },
+ {
+  "form": 34,
+  "pages": [
+   48,
+   48
+  ],
+  "title": "ЗАКЛУЧОК за запирање на извршување",
+  "legal_basis_hint": "(врз основа на член 111 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1693
+ },
+ {
+  "form": 35,
+  "pages": [
+   49,
+   50
+  ],
+  "title": "ЗАКЛУЧОК за намирување на еден доверител",
+  "legal_basis_hint": "(врз основа на член 113 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2176
+ },
+ {
+  "form": 36,
+  "pages": [
+   51,
+   52
+  ],
+  "title": "ЗАКЛУЧОК за намирување на повеќе доверители",
+  "legal_basis_hint": "",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2988
+ },
+ {
+  "form": 37,
+  "pages": [
+   53,
+   54
+  ],
+  "title": "НАЛОГ ЗА ЗАБРАНА НА ПОБАРУВАЊЕ ОД ДОЛЖНИКОВ ДОЛЖНИК",
+  "legal_basis_hint": "(врз основа на член 119 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2176
+ },
+ {
+  "form": 38,
+  "pages": [
+   55,
+   56
+  ],
+  "title": "НАЛОГ ЗА ЗАБРАНА НА ПОБАРУВАЊЕ НА ДОЛЖНИКОТ ОД БАНКА ИЛИ ШТЕДИЛНИЦА",
+  "legal_basis_hint": "(врз основа на член 121 ставови (4), (5) и (6) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1798
+ },
+ {
+  "form": 39,
+  "pages": [
+   57,
+   58
+  ],
+  "title": "НАЛОГ за забрана на побарување од должников должник",
+  "legal_basis_hint": "(врз основа на член 126 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2577
+ },
+ {
+  "form": 40,
+  "pages": [
+   59,
+   61
+  ],
+  "title": "НАЛОГ за пренос на побарување од должников должник за наплата",
+  "legal_basis_hint": "(врз основа на член 133 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 4311
+ },
+ {
+  "form": 41,
+  "pages": [
+   62,
+   63
+  ],
+  "title": "НАЛОГ за пренос на побарување запишано во јавна книга заради наплата",
+  "legal_basis_hint": "(врз основа на член 134 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 2379
+ },
+ {
+  "form": 42,
+  "pages": [
+   64,
+   66
+  ],
+  "title": "НАЛОГ за пренос на побарување од должников должник наместо исплата",
+  "legal_basis_hint": "(врз основа на членовите 128 и 139 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 3893
+ },
+ {
+  "form": 43,
+  "pages": [
+   67,
+   68
+  ],
+  "title": "НАЛОГ за пренос на побарување запишано во јавна книга наместо исплата",
+  "legal_basis_hint": "(врз основа на член 139 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 1949
+ },
+ {
+  "form": 44,
+  "pages": [
+   69,
+   71
+  ],
+  "title": "НАЛОГ ЗАИЗВРШУВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 141 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 5003
+ },
+ {
+  "form": 45,
+  "pages": [
+   72,
+   72
+  ],
+  "title": "БАРАЊЕ за информација од работодавач",
+  "legal_basis_hint": "(врз основа на член 143 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "employer",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1133
+ },
+ {
+  "form": 46,
+  "pages": [
+   73,
+   73
+  ],
+  "title": "БЛРАЊЕ за изрекување на парична казна",
+  "legal_basis_hint": "(врз основа на член 143 став (2), а во врска со член 230 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "employer",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 952
+ },
+ {
+  "form": 47,
+  "pages": [
+   74,
+   76
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 144 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 5073
+ },
+ {
+  "form": 48,
+  "pages": [
+   77,
+   77
+  ],
+  "title": "НАЛОГ ЗАИЗВРШУВАЊЕ за наплата на пропуштени пристигнати рати",
+  "legal_basis_hint": "(врз основа на член 146 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1334
+ },
+ {
+  "form": 49,
+  "pages": [
+   78,
+   79
+  ],
+  "title": "НАЛОГ за извршување врз побарување по сметка кај банка на физичко лице",
+  "legal_basis_hint": "(врз основа на член 149 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2770
+ },
+ {
+  "form": 50,
+  "pages": [
+   80,
+   81
+  ],
+  "title": "НАЛОГ за забрана врз побарување да се предадат или испорачаат подвижни предмети",
+  "legal_basis_hint": "(врз основа на член 150 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2279
+ },
+ {
+  "form": 51,
+  "pages": [
+   82,
+   83
+  ],
+  "title": "НАЛОГ за забрана за располагање и оптоварување на хартии од вредност",
+  "legal_basis_hint": "(врз основа на член 160 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2401
+ },
+ {
+  "form": 52,
+  "pages": [
+   84,
+   84
+  ],
+  "title": "ЗАКЛУЧОК за продажба на хартии од вредност",
+  "legal_basis_hint": "(врз основа на член 161 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1539
+ },
+ {
+  "form": 53,
+  "pages": [
+   85,
+   86
+  ],
+  "title": "НАЛОГ за запленување на удел во трговско друштво",
+  "legal_basis_hint": "(врз основа на член 163 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2838
+ },
+ {
+  "form": 54,
+  "pages": [
+   87,
+   87
+  ],
+  "title": "БАРАЊЕ за изрекување на парична казна",
+  "legal_basis_hint": "(врз основа на член 163 став (7), а во врска со член 230 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 937
+ },
+ {
+  "form": 55,
+  "pages": [
+   88,
+   88
+  ],
+  "title": "ЗАКЛУЧОК за процена на вредноста на уделот во трговско друштво",
+  "legal_basis_hint": "(врз основа на член 164 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1482
+ },
+ {
+  "form": 56,
+  "pages": [
+   89,
+   89
+  ],
+  "title": "ЗАКЛУЧОК за утврдување на вредност на удел во трговско друштво",
+  "legal_basis_hint": "(врз основа на член 164 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1104
+ },
+ {
+  "form": 57,
+  "pages": [
+   90,
+   91
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ ВРЗ НЕДВИЖНОСТ",
+  "legal_basis_hint": "(врз основа на член 166 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 3439
+ },
+ {
+  "form": 58,
+  "pages": [
+   92,
+   92
+  ],
+  "title": "ПОПИШ АН О СЕ ЗАБРАНУВА ОТУЃУВАЊЕ, ОПТОВАРУВАЊЕ ИЛИ БИЛО КАКВО РАСПОЛАГАЊЕ СО ОВАА НЕДВИЖНОСТ. ПРЕДУПРЕДУВАЊЕ!",
+  "legal_basis_hint": "",
+  "roles": [
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 992
+ },
+ {
+  "form": 59,
+  "pages": [
+   93,
+   93
+  ],
+  "title": "ЗАКЛУЧОК",
+  "legal_basis_hint": "(врз основа на член 167 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 863
+ },
+ {
+  "form": 60,
+  "pages": [
+   94,
+   94
+  ],
+  "title": "ЗАКЛУЧОК",
+  "legal_basis_hint": "(врз основа на член 167 ставови (2) и (3)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1066
+ },
+ {
+  "form": 61,
+  "pages": [
+   95,
+   96
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 169 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 2242
+ },
+ {
+  "form": 62,
+  "pages": [
+   97,
+   97
+  ],
+  "title": "ЗАКЛУЧОК за дозволување за разгледување на недвижност",
+  "legal_basis_hint": "(врз основа на член 174 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1037
+ },
+ {
+  "form": 63,
+  "pages": [
+   98,
+   98
+  ],
+  "title": "ЗАКЛУЧОК за определување на проценител кој ќе врши процена на недвижност",
+  "legal_basis_hint": "(врз основа на член 176 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1578
+ },
+ {
+  "form": 64,
+  "pages": [
+   99,
+   99
+  ],
+  "title": "ЗАКЛУЧОК за утврдување на вредност на недвижност",
+  "legal_basis_hint": "(врз основа на член 177 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1055
+ },
+ {
+  "form": 65,
+  "pages": [
+   100,
+   100
+  ],
+  "title": "ЗАКЛУЧОК за запирање на извршување по предлог",
+  "legal_basis_hint": "(врз основа на член 178 став (1) од Законот за извригување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1291
+ },
+ {
+  "form": 66,
+  "pages": [
+   101,
+   102
+  ],
+  "title": "ЗАКЛУЧОК ЗА УСНА ЈАВНА ПРОДАЖБА",
+  "legal_basis_hint": "(врз основа на членовите 179 став (1), 181 став (1) и 182 став (1) од Законот за",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 2698
+ },
+ {
+  "form": 67,
+  "pages": [
+   103,
+   105
+  ],
+  "title": "ЗАПИСНИК",
+  "legal_basis_hint": "(врз основа на член 186 став (4) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 3394
+ },
+ {
+  "form": 68,
+  "pages": [
+   106,
+   106
+  ],
+  "title": "ЗАКЛУЧОК за извршена продажба на недвижност",
+  "legal_basis_hint": "(врз основа на член 186 став (6) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 1126
+ },
+ {
+  "form": 69,
+  "pages": [
+   107,
+   107
+  ],
+  "title": "ЗАКЛУЧОК за огласување на продажба за неважечка",
+  "legal_basis_hint": "(врз основа на член 188 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 1225
+ },
+ {
+  "form": 70,
+  "pages": [
+   108,
+   108
+  ],
+  "title": "ЗАКЛУЧОК за предавање на недвижност во владение",
+  "legal_basis_hint": "(врз основа на член 189 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 1093
+ },
+ {
+  "form": 71,
+  "pages": [
+   109,
+   109
+  ],
+  "title": "ЗАКЛУЧОК за определување висина на надоместокот за личните службености и стварните",
+  "legal_basis_hint": "(врз основа на член 195 став (1) од Законот за извригување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1362
+ },
+ {
+  "form": 72,
+  "pages": [
+   110,
+   110
+  ],
+  "title": "ЗАКЛУЧОК за упатување на спор",
+  "legal_basis_hint": "(врз основа на член 197 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1297
+ },
+ {
+  "form": 73,
+  "pages": [
+   111,
+   111
+  ],
+  "title": "ЗАКЛУЧОК за определување на времето за делба",
+  "legal_basis_hint": "(врз основа на член 202 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1378
+ },
+ {
+  "form": 74,
+  "pages": [
+   112,
+   113
+  ],
+  "title": "ЗАПИСНИК ЗА ДЕЛБА НА ИЗНОСОТ ПОСТИГНАТ СО ПРОДАЖБА НА НЕДВИЖНОСТ",
+  "legal_basis_hint": "(врз основа на член 202 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2130
+ },
+ {
+  "form": 75,
+  "pages": [
+   114,
+   115
+  ],
+  "title": "ЗАКЛУЧОК за намирување",
+  "legal_basis_hint": "(врз основа на член 203 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "buyer"
+  ],
+  "has_table": false,
+  "ocr_chars": 2484
+ },
+ {
+  "form": 76,
+  "pages": [
+   116,
+   117
+  ],
+  "title": "ЗАКЛУЧОК за определување на проценител кој ќе врши процена на недвижност",
+  "legal_basis_hint": "(врз основа на членовите 176 став (1) и 205-а став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 2175
+ },
+ {
+  "form": 77,
+  "pages": [
+   118,
+   119
+  ],
+  "title": "ЗАКЛУЧОК за извршена продажба на изграден дел од идна градба",
+  "legal_basis_hint": "(врз основа на член 205-а ставови (2) и (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 1881
+ },
+ {
+  "form": 78,
+  "pages": [
+   120,
+   121
+  ],
+  "title": "ЗАКЛУЧОК за извршена продажба на посебен дел од недвижен имот",
+  "legal_basis_hint": "(врз основа на член 205-а ставови (4), (5), (6) и (7) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre",
+   "buyer",
+   "bidder"
+  ],
+  "has_table": false,
+  "ocr_chars": 1907
+ },
+ {
+  "form": 79,
+  "pages": [
+   122,
+   126
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ",
+  "legal_basis_hint": "",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 9004
+ },
+ {
+  "form": 80,
+  "pages": [
+   127,
+   127
+  ],
+  "title": "ЗАКЛУЧОК за запирање со извршување од сметка",
+  "legal_basis_hint": "(врз основа на член 213 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1046
+ },
+ {
+  "form": 81,
+  "pages": [
+   128,
+   128
+  ],
+  "title": "ЗАКЛУЧОК за пренос на износ на средства од сметка на должник",
+  "legal_basis_hint": "(врз основа на членовите 149 и 214 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1462
+ },
+ {
+  "form": 82,
+  "pages": [
+   129,
+   129
+  ],
+  "title": "НАЛОГ за извршување заради предавање на определени предмети кога предметите се",
+  "legal_basis_hint": "(врз основа на член 220 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1540
+ },
+ {
+  "form": 83,
+  "pages": [
+   130,
+   132
+  ],
+  "title": "ЗАПИСНИК ЗА ОДЗЕМАЊЕ И ПРЕДАВАЊЕ НА ОПРЕДЕЛЕНИ ПРЕДМЕТИ",
+  "legal_basis_hint": "(врз основа на член 220 од Законот за извригување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2277
+ },
+ {
+  "form": 84,
+  "pages": [
+   133,
+   134
+  ],
+  "title": "ЗАКЛУЧОК за процена и исплата на вредноста на определени предмети кои не се најдени ни",
+  "legal_basis_hint": "(врз основа на член 221 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1841
+ },
+ {
+  "form": 85,
+  "pages": [
+   135,
+   135
+  ],
+  "title": "ЗАКЛУЧОК за овластување на доверител за набавка на предмети и наложување на должник за исплата на износот потребен за набавка на заменливи предмети кои не се",
+  "legal_basis_hint": "(врз основа на член 223 ставови (1) и (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1467
+ },
+ {
+  "form": 86,
+  "pages": [
+   136,
+   137
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ",
+  "legal_basis_hint": "(врз основа на член 226 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2293
+ },
+ {
+  "form": 87,
+  "pages": [
+   138,
+   139
+  ],
+  "title": "ЗАПИСНИК ЗА ИСПРАЗНУВАЊЕ И ПРЕДАВАЊЕ НА НЕДВИЖНОСТ",
+  "legal_basis_hint": "(врз основа на членовите226 став (1) и 189 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 2640
+ },
+ {
+  "form": 88,
+  "pages": [
+   140,
+   141
+  ],
+  "title": "ЗАКЛУЧОК за овластување на доверителот да изврши или да довери на друг дејствие што",
+  "legal_basis_hint": "(врз основа на член 229 ставови () и (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1681
+ },
+ {
+  "form": 89,
+  "pages": [
+   142,
+   142
+  ],
+  "title": "НАЛОГ за враќање на трошоците",
+  "legal_basis_hint": "(врз основа на член 229 став (3) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1112
+ },
+ {
+  "form": 90,
+  "pages": [
+   143,
+   143
+  ],
+  "title": "БЛРАЊЕ за изрекување на парична казна",
+  "legal_basis_hint": "(врз основа на член 230 став (2) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 925
+ },
+ {
+  "form": 91,
+  "pages": [
+   144,
+   144
+  ],
+  "title": "НАЛОГ за извршување на дејствие што може да го изврши само должник",
+  "legal_basis_hint": "(врз основа на член 230 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1836
+ },
+ {
+  "form": 92,
+  "pages": [
+   145,
+   145
+  ],
+  "title": "НАЛОГ за утврдување на нов рок за исполнување на обврската на должникот (врз",
+  "legal_basis_hint": "",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1327
+ },
+ {
+  "form": 93,
+  "pages": [
+   146,
+   146
+  ],
+  "title": "НАЛОГ за исполнување на обврската на триење",
+  "legal_basis_hint": "(врз основа на член 231 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1252
+ },
+ {
+  "form": 94,
+  "pages": [
+   147,
+   147
+  ],
+  "title": "НАЛОГ за полагање на гаранција за штета",
+  "legal_basis_hint": "(врз основа на член 231 став (2), а во врска со член 31 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1497
+ },
+ {
+  "form": 95,
+  "pages": [
+   148,
+   148
+  ],
+  "title": "НАЛОГ за враќање на предметите во владение или воспоставување на состојбата пред",
+  "legal_basis_hint": "(врз основа на членовите 232 став (1) и 233 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1464
+ },
+ {
+  "form": 96,
+  "pages": [
+   149,
+   150
+  ],
+  "title": "НАЛОГ за враќање на работник на работа или доверување на работи",
+  "legal_basis_hint": "(врз основа на членовите 234 и 235 од Законот за извригување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 1996
+ },
+ {
+  "form": 97,
+  "pages": [
+   151,
+   152
+  ],
+  "title": "НАЛОГ ЗА ИЗВРШУВАЊЕ НА ФИЗИЧКА ДЕЛБА",
+  "legal_basis_hint": "(врз основа на член 236 од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "bank",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 2902
+ },
+ {
+  "form": 98,
+  "pages": [
+   153,
+   154
+  ],
+  "title": "ЗАПИСНИК",
+  "legal_basis_hint": "(врз основа на член 239-а став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court",
+   "cadastre"
+  ],
+  "has_table": false,
+  "ocr_chars": 2485
+ },
+ {
+  "form": 99,
+  "pages": [
+   155,
+   155
+  ],
+  "title": "НАЛОГ за запишување на пренос на права во јавна книга",
+  "legal_basis_hint": "(врз основа на член 239-6 став (1) од Законот за извршување)",
+  "roles": [
+   "debtor",
+   "creditor",
+   "court"
+  ],
+  "has_table": false,
+  "ocr_chars": 924
+ }
+]

@@ -1,0 +1,27 @@
+name: yearly holiday review
+on:
+  schedule:
+    - cron: "0 7 1 12 *"    # 1 December: review next year's estimated (lunar) holidays
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Report holidays for next year
+        id: report
+        continue-on-error: true
+        run: PYTHONPATH=. python tools/holiday_report.py | tee report.txt
+      - name: Open an issue when dates need checking
+        if: steps.report.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Verify estimated public holidays for next year" \
+            --body "$(printf 'The holidays package only estimates some dates. Check them against the official list, then record corrections in enforcedocs/holiday_overrides.json (add/remove).\n\n```\n'; cat report.txt; printf '\n```\n')"

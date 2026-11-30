@@ -1,0 +1,5 @@
+{
+  "_comment": "Corrections to the `holidays` package, applied by calendar_mk.py. 'add' = extra non-working dates, 'remove' = dates the package lists wrongly. ISO dates. Review each December (see tools/holiday_report.py).",
+  "add": [],
+  "remove": []
+}

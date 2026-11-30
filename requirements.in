@@ -1,0 +1,10 @@
+# Direct dependencies (loose). `requirements.txt` is the pinned lock compiled from this file:
+#   pip-compile --strip-extras requirements.in -o requirements.txt   (Dependabot keeps both updated)
+pydantic>=2.5
+jinja2>=3.1
+reportlab>=4.0
+pymupdf>=1.24
+pillow>=10
+numpy>=1.26
+holidays>=0.60
+pytest>=8
